@@ -1,0 +1,21 @@
+metric,value,unit,context
+gpu_name,NVIDIA GeForce MX250,text,Hardware used for benchmarking
+compute_capability,61,text,GPU architecture capability
+cuda_runtime,12090,version_code,CUDA runtime used by CuPy
+numpy_version,2.5.5,version,CPU numerical computing backend
+cupy_version,14.2.0,version,GPU numerical computing backend
+warmup_runs,3,runs,Excluded from measured timings
+measured_runs,10,runs,Median used for speedup calculation
+best_elementwise_speedup,3.717736341663759,x,Mathematical Transformation
+best_compute_speedup,18.186556094817703,x,Mathematical Transformation
+best_compute_dataset_size,1000000,elements,Mathematical Transformation
+best_end_to_end_speedup,2.2592907498742028,x,Mathematical Transformation
+best_end_to_end_dataset_size,1000000,elements,Mathematical Transformation
+best_end_to_end_latency_reduction,55.738321858057446,percent,Compared with CPU execution
+estimated_transfer_share,79.34384755151932,percent,Separate transfer medians divided by E2E median
+first_observed_compute_gpu_win,500000,elements,Addition
+first_observed_compute_gpu_win,100000,elements,Mathematical Transformation
+first_observed_end_to_end_gpu_win,100000,elements,Mathematical transformation
+highest_observed_gpu_memory,510.7064447402954,MiB,"Highest sampled memory, not true peak"
+memory_pool_limit,512.0,MiB,CuPy default memory pool limit
+total_benchmark_records,23,records,"Steps 3.2, 3.3 and 3.4"

@@ -1,0 +1,9 @@
+document_id,token_count,shingle_count,hashed_shingle_count,integer_memory_bytes,status
+DOC001,8,7,7,56,VALID
+DOC002,8,7,7,56,VALID
+DOC003,8,7,7,56,VALID
+DOC004,9,8,8,64,VALID
+DOC005,8,7,7,56,VALID
+DOC006,8,7,7,56,VALID
+DOC007,8,7,7,56,VALID
+DOC008,0,0,0,0,EMPTY_OR_TOO_SHORT

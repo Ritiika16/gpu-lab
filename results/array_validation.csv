@@ -1,0 +1,9 @@
+metric,cpu_result,gpu_result,validation
+tax,"[18.0, 45.0, 90.0, 135.0, 180.0]","[18.0, 45.0, 90.0, 135.0, 180.0]",PASSED
+final_amounts,"[118.0, 295.0, 590.0, 885.0, 1180.0]","[118.0, 295.0, 590.0, 885.0, 1180.0]",PASSED
+high_value_flags,"[0, 0, 1, 1, 1]","[0, 0, 1, 1, 1]",PASSED
+total_revenue,2600.0,2600.0,PASSED
+total_tax,468.0,468.0,PASSED
+total_final_amount,3068.0,3068.0,PASSED
+average_final_amount,613.5999755859375,613.5999755859375,PASSED
+high_value_count,3,3,PASSED

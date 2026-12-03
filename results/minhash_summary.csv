@@ -1,0 +1,47 @@
+metric,value,unit,context
+gpu_name,NVIDIA GeForce MX250,text,GPU hardware
+hash_functions,128,functions,MinHash signature length
+hash_seed,42,integer,Deterministic coefficient generation
+shingle_size,2,words,Overlapping word shingles
+shingle_batch_size,4096,shingles,Maximum shingles per GPU batch
+prime_modulus,4294967291,integer,Shared CPU/GPU hash modulus
+total_documents,8,documents,Synthetic document dataset
+valid_documents,7,documents,Eligible for MinHash
+excluded_documents,1,documents,Empty or insufficient shingles
+signature_values,896,values,Across all valid documents
+matching_signature_values,896,values,Exact CPU/GPU matches
+cpu_gpu_signature_equality,100.0,percent,"Numerical parity, not detection accuracy"
+benchmark_configurations,7,configurations,Repeated numerical MinHash benchmarks
+best_relative_gpu_speedup,14.90736444341098,x,Best observed numerical MinHash speedup
+best_speedup_workload,250000,shingles,Workload with highest relative GPU speedup
+gpu_winning_configurations,6,configurations,Speedup greater than one
+first_observed_gpu_win,1000,shingles,Tested workloads only
+largest_shingle_workload,250000,shingles,Synthetic numerical benchmark
+largest_hash_computation_count,32000000,hash evaluations,Per largest signature generation
+largest_workload_cpu_median,963.1513999775052,ms,Largest numerical workload
+largest_workload_gpu_median,64.60909999441355,ms,"Includes transfers, monitoring and cleanup"
+largest_workload_speedup,14.90736444341098,x,Relative to CPU implementation
+largest_workload_hash_throughput,495286267.76672155,hash evaluations/sec,GPU numerical pipeline throughput
+unbatched_matrix_memory,244.140625,MiB,Theoretical single full hash matrix
+batched_matrix_memory,4.0,MiB,Theoretical single batch hash matrix
+theoretical_matrix_memory_reduction,98.36160000000001,percent,Not measured total VRAM reduction
+highest_sampled_vram,420.7064447402954,MiB,"Highest observed sample, not true peak"
+highest_sampled_pool_memory,8.0341796875,MiB,Highest observed CuPy pool allocation
+threshold,0.5,ratio,Synthetic document evaluation
+total_pairs,21,pairs,Synthetic document evaluation
+identical_shingle_pairs,3,pairs,Synthetic document evaluation
+exact_near_duplicate_pairs,4,pairs,Synthetic document evaluation
+candidate_pairs,7,pairs,Synthetic document evaluation
+verified_candidate_pairs,7,pairs,Synthetic document evaluation
+true_positives,7,pairs,Synthetic document evaluation
+true_negatives,14,pairs,Synthetic document evaluation
+false_positives,0,pairs,Synthetic document evaluation
+false_negatives,0,pairs,Synthetic document evaluation
+precision,1.0,ratio,Synthetic document evaluation
+recall,1.0,ratio,Synthetic document evaluation
+accuracy,1.0,ratio,Synthetic document evaluation
+f1_score,1.0,ratio,Synthetic document evaluation
+mean_absolute_error,0.00876322751322751,ratio,Synthetic document evaluation
+maximum_absolute_error,0.09288194444444442,ratio,Synthetic document evaluation
+signature_validation,PASSED,status,Exact CPU/GPU numerical equality
+memory_safety_validation,PASSED,status,Sampled GPU memory within project limits

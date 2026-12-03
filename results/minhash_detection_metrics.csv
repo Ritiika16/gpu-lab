@@ -1,0 +1,17 @@
+metric,value
+total_pairs,21
+true_positives,7
+true_negatives,14
+false_positives,0
+false_negatives,0
+precision,1.0
+recall,1.0
+accuracy,1.0
+f1_score,1.0
+threshold,0.5
+mean_absolute_error,0.00876322751322751
+maximum_absolute_error,0.09288194444444442
+candidate_pairs,7
+verified_candidate_pairs,7
+identical_shingle_pairs,3
+exact_near_duplicate_pairs,4

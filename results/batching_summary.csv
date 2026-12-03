@@ -1,0 +1,28 @@
+metric,value,unit,context
+gpu_name,NVIDIA GeForce MX250,text,GPU hardware
+gpu_memory_target,1024.0,MiB,Application-level memory target
+memory_pool_limit,512.0,MiB,CuPy memory pool limit
+safety_reserve,64.0,MiB,Conservative allocation reserve
+fixed_processed_elements,10000000,elements,Fixed batch processing
+fixed_completed_batches,10,batches,Fixed batch processing
+fixed_highest_sampled_vram,430.7064447402954,MiB,"Highest sampled VRAM, not true peak"
+fixed_highest_sampled_pool,19.07470703125,MiB,Highest sampled CuPy pool memory
+adaptive_processed_elements,2000000,elements,Simulated OOM recovery
+adaptive_completed_batches,8,batches,Recovered execution
+simulated_recovery_events,2,events,Controlled fault injection
+initial_adaptive_batch_size,1000000,elements,Before simulated allocation failure
+final_adaptive_batch_size,250000,elements,After successful recovery
+adaptive_batch_size_reduction,75.0,percent,Controlled recovery experiment
+benchmark_configurations,6,configurations,Repeated batch size experiments
+fastest_batch_size,1000000,elements,Fastest observed configuration
+fastest_median_latency,49.926500068977475,ms,Median GPU pipeline execution
+best_batch_speedup,1.1520515144414667,x,Relative to CPU baseline
+best_batch_throughput,100147216.26975851,elements/sec,Fastest observed configuration
+recommended_balanced_batch_size,500000,elements,Lowest pool memory within 10% of fastest
+balanced_pool_memory,9.53857421875,MiB,Recommended balanced configuration
+lowest_memory_batch_size,50000,elements,Minimum sampled pool usage
+lowest_sampled_pool_memory,0.95458984375,MiB,Lowest memory configuration
+first_observed_batch_gpu_win,500000,elements,Tested batch sizes only
+highest_sampled_vram,450.7064447402954,MiB,Across exported Step 4 experiments
+memory_safety_validation,PASSED,status,All exported samples within project limits
+recovery_validation,PASSED,status,"Simulated failures, not physical GPU exhaustion"
